@@ -3072,6 +3072,42 @@ entries:
     version: 0.14.5
   step-issuer:
   - apiVersion: v2
+    appVersion: 0.12.1
+    created: "2026-12-15T21:55:02.098555-08:00"
+    description: Step-issuer helm chart for kubernetes.
+    digest: 84c8be9fba3a9135983a501a1daff5531b7d8ea706e35c737ddbab14e1069aed
+    home: https://smallstep.com
+    keywords:
+    - authority
+    - ca
+    - cert-manager
+    - certificate
+    - certificate-authority
+    - certificates
+    - kubernetes
+    - pki
+    - security
+    - security-tools
+    - smallstep
+    - ssh
+    - step
+    - step-ca
+    - step-issuer
+    - tls
+    - x509
+    maintainers:
+    - email: mariano@smallstep.com
+      name: Mariano Cano
+    - email: abigaelse2@gmail.com
+      name: Irwan Shofwan
+    - email: muhammad.fauzan.razandi.16@gmail.com
+      name: Muhammad Fauzan Razandi
+    name: step-issuer
+    type: application
+    urls:
+    - https://smallstep.github.io/helm-charts/step-issuer-1.12.1.tgz
+    version: 1.12.1
+  - apiVersion: v2
     appVersion: 0.11.0
     created: "2026-06-25T11:28:15.272768-07:00"
     description: Step-issuer helm chart for kubernetes.
@@ -4084,4 +4120,4 @@ entries:
     urls:
     - https://smallstep.github.io/helm-charts/step-issuer-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-15T21:54:34.038993-08:00"
+generated: "2026-12-15T21:55:02.097014-08:00"
