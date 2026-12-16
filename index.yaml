@@ -3,17 +3,17 @@ entries:
   autocert:
   - apiVersion: v2
     appVersion: 0.20.7
-    created: "2026-12-15T21:57:15.265806-08:00"
+    created: "2026-12-15T21:59:22.602323-08:00"
     dependencies:
     - condition: step-certificates.enabled
       name: step-certificates
       repository: https://smallstep.github.io/helm-charts
       tags:
       - step-certificates
-      version: 1.30.0
+      version: 1.31.0
     description: A kubernetes add-on that automatically injects TLS/HTTPS certificates
       into your containers.
-    digest: 75ec7a8a6deed4642a640548955b66ec53261316adf2e40fee1736931b9eb058
+    digest: 31c2bf37bf1728fdfb005b01a751064eddce6b9e961c4a1d118f721e8cb60a21
     home: https://smallstep.com
     icon: https://raw.githubusercontent.com/smallstep/autocert/master/icon.png
     keywords:
@@ -4120,4 +4120,4 @@ entries:
     urls:
     - https://smallstep.github.io/helm-charts/step-issuer-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-15T21:57:15.262733-08:00"
+generated: "2026-12-15T21:59:22.598794-08:00"
