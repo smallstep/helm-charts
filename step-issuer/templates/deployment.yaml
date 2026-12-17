@@ -63,10 +63,15 @@ spec:
         command: ["/manager"]
         securityContext:
           {{- toYaml .Values.securityContext | nindent 10 }}
-        {{- if .Values.tunnel.enabled }}
+        {{- if or .Values.tunnel.enabled .Values.env }}
         env:
+          {{- if .Values.tunnel.enabled }}
           - name: STEP_TLS_TUNNEL
             value: /opt/config/tunnel.json
+          {{- end }}
+          {{- with .Values.env }}
+          {{- toYaml . | nindent 10 }}
+          {{- end }}
         {{- end }}
         resources:
           {{- toYaml .Values.resources | nindent 10 }}
